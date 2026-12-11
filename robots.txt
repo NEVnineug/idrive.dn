@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://idrive.dn.ua/lviv/sitemap.xml
